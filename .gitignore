@@ -1,0 +1,5 @@
+/myLog.log
+*.log
+*.cpp
+ignore/
+vdfvl;
